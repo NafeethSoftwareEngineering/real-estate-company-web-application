@@ -1,0 +1,141 @@
+.contact {
+  margin: 80px auto;
+  display: flex;
+  max-width: 85%;
+  align-items: flex-start;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.contact-col {
+  color: black;
+}
+
+.contact-col h3 {
+  margin-top: 5px;
+  color: #000f38;
+  font-weight: 500;
+  font-size: 22px;
+  align-items: center;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.contact-col:first-child {
+  flex-basis: 50%;
+}
+
+.contact-col:last-child {
+  flex-basis: 50%;
+}
+
+.contact form {
+  width: 100%;
+}
+
+.contact-col h3 img {
+  width: 35px;
+  margin-left: 10px;
+}
+
+.contact-col p {
+  max-width: 450px;
+  list-style: 0.4;
+  letter-spacing: 0.2px;
+  font-size: 13px;
+  font-weight: 450;
+  color: #888;
+}
+
+.contact-col ul li {
+  display: flex;
+  align-items: center;
+  margin: 29px 0;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.contact-col li span {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin-right: 7px;
+  font-size: 18px;
+}
+
+.contact-col ul li img {
+  width: 25px;
+  margin-right: 10px;
+}
+
+.contact-col form label {
+  font-size: 14px;
+  font-weight: 450;
+}
+
+.contact form input,
+.contact form textarea {
+  display: block;
+  width: 100%;
+  background: #eee;
+  border: none;
+  padding: 15px;
+  outline: 0;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  resize: none;
+  font-size: 12px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.dark-btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: black;
+  color: #fff;
+  outline: none;
+  border: none;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .contact {
+    display: block;
+  }
+
+  .contact-col {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact {
+    max-width: 1000px;
+  }
+
+  .contact .logo {
+    font-size: 23px;
+  }
+
+  .contact h3 {
+    font-size: 29px;
+  }
+
+  .contact p {
+    font-size: 16px;
+  }
+
+  .contact ul li {
+    font-size: 15px;
+  }
+
+  .contact-col form label {
+    font-size: 15px;
+  }
+
+  .contact form input, .contact
+  form textarea {
+    font-size: 14px;
+  }
+}
